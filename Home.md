@@ -17,3 +17,13 @@ The article on Wikipedia about SHA-2 algorithm family contains information about
 We will have to read files intelligently, that is having a reader buffer of a fixed size and a destination buffer in which we read and compute operations.
 
 One of the best way would be to be inspired by [this method](https://github.com/Devessier/joy/blob/master/reader.c).
+
+## Unit tests
+
+To perform unit testing on our source code, we set up [Catch2](https://github.com/catchorg/Catch2).
+
+Our tests must be written in C++ to compile along with Catch2 header file.
+
+We should unit test all functions to ease and secure development.
+
+We will probably have to set up bash unit tests to test commands outputs?
