@@ -12,6 +12,8 @@ The article on Wikipedia is also quite interesting: https://fr.wikipedia.org/wik
 
 The article on Wikipedia about SHA-2 algorithm family contains information about SHA-256: https://fr.wikipedia.org/wiki/SHA-2#SHA-256
 
+The RFC can be found there: https://tools.ietf.org/html/rfc6234
+
 ## File reading
 
 We will have to read files intelligently, that is having a reader buffer of a fixed size and a destination buffer in which we read and compute operations.
